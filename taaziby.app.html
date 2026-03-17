@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>taaziby.app - معرض الأعمال</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {margin:0;font-family:Arial,sans-serif;background:linear-gradient(135deg,#89f7fe,#66a6ff);color:#333;}
+header{background:#1e1e2f;color:white;padding:20px;text-align:center;}
+header h1{margin:0;font-size:2em;}
+nav{margin-top:10px;}
+nav a{color:white;text-decoration:none;margin:0 15px;font-size:1.1em;}
+nav a:hover{text-decoration:underline;}
+section{padding:40px;max-width:1200px;margin:auto;}
+section h2{margin-bottom:20px;text-align:center;font-size:1.8em;color:#1e1e2f;}
+.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.portfolio-item{background:linear-gradient(135deg,#f6d365,#fda085);border-radius:10px;overflow:hidden;box-shadow:0 4px 8px rgba(0,0,0,0.2);transition:transform 0.3s;}
+.portfolio-item:hover{transform:translateY(-5px);}
+.portfolio-item img{width:100%;height:200px;object-fit:cover;}
+.portfolio-item h3{margin:10px;padding:0 10px;font-size:1.2em;color:#1e1e2f;}
+.portfolio-item p{padding:0 10px 10px 10px;font-size:0.95em;color:#333;}
+.contact-form{max-width:600px;margin:auto;display:flex;flex-direction:column;}
+.contact-form input, .contact-form textarea{margin-bottom:15px;padding:10px;font-size:1em;border:1px solid #ccc;border-radius:5px;}
+.contact-form button{padding:10px;font-size:1.1em;background:#1e1e2f;color:white;border:none;border-radius:5px;cursor:pointer;}
+.contact-form button:hover{background:#333;}
+footer{background:#1e1e2f;color:white;text-align:center;padding:20px;margin-top:40px;}
+</style>
+</head>
+<body>
+<header>
+<h1>taaziby.app</h1>
+<nav>
+<a href="#about">عنّي</a>
+<a href="#portfolio">أعمالي</a>
+<a href="#contact">تواصل معي</a>
+</nav>
+</header>
+
+<section id="about">
+<h2>عنّي</h2>
+<p style="max-width:800px;margin:auto;text-align:center;line-height:1.6;">مرحباً، أنا ليحيى تاعزيب، مبدع ومطور محتوى وأعمال فنية. هذا الموقع يعرض مجموعة من أعمالي ومشاريعي بطريقة منظمة وجذابة. استمتعوا بتصفحها!</p>
+</section>
+
+<section id="portfolio">
+<h2>أعمالي</h2>
+<div class="portfolio-grid">
+<div class="portfolio-item">
+<img src="file:///C:/Users/taazi/OneDrive/Desktop/the%20calculator.html" alt="آلة حاسبة">
+<h3>آلة حاسبة</h3>
+<p><a href="file:///C:/Users/taazi/OneDrive/Desktop/the%20calculator.html">افتح المشروع</a></p>
+</div>
+<div class="portfolio-item">
+<img src="https://via.placeholder.com/400x200/ffd700/000000?text=قريباً" alt="مشروع 2">
+<h3>مشروع 2</h3>
+<p>قريبا إن شاء الله</p>
+</div>
+<div class="portfolio-item">
+<img src="https://via.placeholder.com/400x200/ff69b4/000000?text=قريباً" alt="مشروع 3">
+<h3>مشروع 3</h3>
+<p>قريبا إن شاء الله</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>تواصل معي</h2>
+<form class="contact-form">
+<input type="text" placeholder="اسمك" required>
+<input type="email" placeholder="بريدك الالكتروني" required>
+<textarea rows="5" placeholder="رسالتك" required></textarea>
+<button type="submit">إرسال</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 taaziby.app جميع الحقوق محفوظة</p>
+</footer>
+</body>
+</html>
